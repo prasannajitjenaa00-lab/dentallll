@@ -1,11 +1,11 @@
 import { o as __toESM } from "../_runtime.mjs";
 import { n as require_jsx_runtime, r as require_react } from "../_libs/react+tanstack__react-query.mjs";
+import { A as FaShieldAlt, B as FaTwitter, C as FaMapMarkerAlt, D as FaPhoneAlt, E as FaMoon, F as FaSyringe, H as FaWhatsapp, I as FaTeeth, L as FaTeethOpen, M as FaStar, N as FaStethoscope, O as FaPlus, P as FaSun, R as FaTimes, S as FaInstagram, T as FaMinus, U as FaYoutube, V as FaUserMd, _ as FaClock, a as GiTooth, b as FaGraduationCap, c as FaArrowUp, d as FaBriefcaseMedical, f as FaCalendarCheck, g as FaClinicMedical, h as FaChild, i as GiHealthNormal, j as FaSmile, k as FaQuoteLeft, l as FaAward, m as FaCheckCircle, n as MdEmergency, o as GiToothbrush, p as FaCertificate, r as MdMedicalServices, s as FaAmbulance, t as MdCleanHands, u as FaBars, v as FaEnvelope, w as FaMedal, x as FaHeartbeat, y as FaFacebookF, z as FaTooth } from "../_libs/react-icons.mjs";
 import { a as AnimatePresence, i as motion, n as useSpring, r as useScroll, t as useInView } from "../_libs/framer-motion.mjs";
 import { t as require_aos } from "../_libs/aos.mjs";
-import { A as FaShieldAlt, B as FaTwitter, C as FaMapMarkerAlt, D as FaPhoneAlt, E as FaMoon, F as FaSyringe, H as FaWhatsapp, I as FaTeeth, L as FaTeethOpen, M as FaStar, N as FaStethoscope, O as FaPlus, P as FaSun, R as FaTimes, S as FaInstagram, T as FaMinus, U as FaYoutube, V as FaUserMd, _ as FaClock, a as GiTooth, b as FaGraduationCap, c as FaArrowUp, d as FaBriefcaseMedical, f as FaCalendarCheck, g as FaClinicMedical, h as FaChild, i as GiHealthNormal, j as FaSmile, k as FaQuoteLeft, l as FaAward, m as FaCheckCircle, n as MdEmergency, o as GiToothbrush, p as FaCertificate, r as MdMedicalServices, s as FaAmbulance, t as MdCleanHands, u as FaBars, v as FaEnvelope, w as FaMedal, x as FaHeartbeat, y as FaFacebookF, z as FaTooth } from "../_libs/react-icons.mjs";
 import { i as SwiperSlide, n as Pagination, r as Swiper, t as Autoplay } from "../_libs/swiper.mjs";
 import { t as Lightbox } from "../_libs/yet-another-react-lightbox.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-Cs8N-u0E.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-Dvg71Hi6.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var import_aos = /* @__PURE__ */ __toESM(require_aos());
@@ -209,7 +209,7 @@ var testimonials = [
 	{
 		name: "Ananya Sharma",
 		image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
-		review: "The team at SmileCare was incredibly gentle. My root canal was completely painless — I'd never trust another clinic!",
+		review: "The team at Budha Dental Hospital was incredibly gentle. My root canal was completely painless — I'd never trust another clinic!",
 		rating: 5
 	},
 	{
@@ -250,7 +250,7 @@ var gallery = [
 var faqs = [
 	{
 		q: "Is Root Canal Painful?",
-		a: "Not anymore. With modern rotary endodontics and effective local anesthesia, a root canal at SmileCare feels no different from a regular filling. Most patients report zero discomfort during and after treatment."
+		a: "Not anymore. With modern rotary endodontics and effective local anesthesia, a root canal at Budha Dental Hospital feels no different from a regular filling. Most patients report zero discomfort during and after treatment."
 	},
 	{
 		q: "How Often Should I Visit?",
@@ -363,7 +363,7 @@ var navLinks = [
 		href: "#contact"
 	}
 ];
-var WHATSAPP_URL = "https://wa.me/919999999999?text=Hello%20Doctor,%20I%20want%20to%20book%20an%20appointment.";
+var WHATSAPP_URL = "https://wa.me/919006888136?text=Hello%20Doctor,%20I%20want%20to%20book%20an%20appointment.";
 function Navbar({ onBook }) {
 	const [open, setOpen] = (0, import_react.useState)(false);
 	const [scrolled, setScrolled] = (0, import_react.useState)(false);
@@ -390,14 +390,15 @@ function Navbar({ onBook }) {
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
 						href: "#home",
 						className: "flex items-center gap-2 font-bold text-lg shrink-0",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-							className: "grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-medblue to-teal text-white shadow-soft",
-							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaTooth, { className: "text-lg" })
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+							src: "/logo (2).png",
+							alt: "Budha Dental Hospital Logo",
+							className: "h-14 w-auto max-w-[160px] object-contain rounded-xl"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 							className: "hidden sm:block",
-							children: ["Smile", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							children: ["Budha Dental ", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 								className: "text-gradient",
-								children: "Care"
+								children: "Hospital"
 							})]
 						})]
 					}),
@@ -531,7 +532,7 @@ function AnnouncementBar() {
 				className: "flex items-center gap-5 flex-wrap",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 					className: "inline-flex items-center gap-1.5 font-medium",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaPhoneAlt, { className: "text-[10px] opacity-80" }), "+91 99999 99999"]
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaPhoneAlt, { className: "text-[10px] opacity-80" }), "+91 90068 88136"]
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 					className: "hidden sm:inline-flex items-center gap-1.5 opacity-90",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaClock, { className: "text-[10px]" }), "Mon – Sat: 9AM – 9PM"]
@@ -870,7 +871,7 @@ function About() {
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-5 text-muted-foreground text-lg",
-						children: "With over a decade of experience across cosmetic, restorative, and pediatric dentistry, Dr. Mehta blends clinical excellence with warm bedside manner. His patient-first philosophy has made SmileCare one of the most trusted clinics in the region."
+						children: "With over a decade of experience across cosmetic, restorative, and pediatric dentistry, Dr. Mehta blends clinical excellence with warm bedside manner. His patient-first philosophy has made Budha Dental Hospital one of the most trusted clinics in the region."
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "mt-6 grid sm:grid-cols-2 gap-4",
@@ -1033,7 +1034,7 @@ function WhyChooseUs() {
 					"The ",
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 						className: "text-gradient",
-						children: "SmileCare"
+						children: "Budha Dental Hospital"
 					}),
 					" Difference"
 				] }),
@@ -1469,20 +1470,21 @@ function Contact() {
 							icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaMapMarkerAlt, {}),
 							title: "Clinic Address",
 							lines: [
-								"123 Wellness Ave,",
-								"MG Road, Bengaluru",
-								"Karnataka 560001"
+								"opp. Rajender.nagar.terminal car parking,",
+								"Munna Chak, Kankarbagh,",
+								"Chitragupta Nagar, Patna,",
+								"Bihar 800020"
 							]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(InfoCard, {
 							icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaPhoneAlt, {}),
 							title: "Phone Number",
-							lines: ["+91 99999 99999", "+91 88888 88888"]
+							lines: ["+91 90068 88136"]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(InfoCard, {
 							icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaEnvelope, {}),
 							title: "Email",
-							lines: ["care@smilecare.in", "appointments@smilecare.in"]
+							lines: ["kishoreamartya1@gmail.com"]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(InfoCard, {
 							icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaClock, {}),
@@ -1494,7 +1496,7 @@ function Contact() {
 					className: "rounded-3xl overflow-hidden shadow-soft border border-border h-[420px] lg:h-full min-h-[420px]",
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("iframe", {
 						title: "Clinic location",
-						src: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.081574817089!2d77.60411!3d12.97406!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae167f26e3aaab%3A0x1c3fef0a3f3f3f3f!2sMG%20Road%2C%20Bengaluru!5e0!3m2!1sen!2sin!4v1700000000000",
+						src: "https://maps.google.com/maps?q=opp.+Rajender.nagar.terminal+car+parking,+Munna+Chak,+Kankarbagh,+Chitragupta+Nagar,+Patna,+Bihar+800020&t=&z=16&ie=UTF8&iwloc=&output=embed",
 						width: "100%",
 						height: "100%",
 						loading: "lazy",
@@ -1537,6 +1539,18 @@ function AppointmentSection({ formRef }) {
 	});
 	const onSubmit = (e) => {
 		e.preventDefault();
+		const messageText = `Hello Doctor,
+
+I would like to request an appointment. Here are my details:
+
+*Name*: ${form.name}
+*Phone*: ${form.phone}
+*Email*: ${form.email || "N/A"}
+*Treatment*: ${form.treatment}
+*Preferred Date*: ${form.date}
+*Message*: ${form.message || "N/A"}`;
+		const whatsappUrl = `https://wa.me/919006888136?text=${encodeURIComponent(messageText)}`;
+		window.open(whatsappUrl, "_blank");
 		setSuccess(true);
 		setForm({
 			name: "",
@@ -1588,7 +1602,7 @@ function AppointmentSection({ formRef }) {
 						label: "Phone",
 						value: form.phone,
 						onChange: set("phone"),
-						placeholder: "+91 99999 99999",
+						placeholder: "+91 90068 88136",
 						required: true
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
@@ -1713,10 +1727,11 @@ function Footer() {
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "flex items-center gap-2 font-bold text-xl",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-							className: "grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-medblue to-teal text-white",
-							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaTooth, {})
-						}), "SmileCare"]
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+							src: "/logo (2).png",
+							alt: "Budha Dental Hospital Logo",
+							className: "h-14 w-auto max-w-[160px] object-contain rounded-xl"
+						}), "Budha Dental Hospital"]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-4 text-background/70 text-sm",
@@ -1795,7 +1810,7 @@ function Footer() {
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
 				"© ",
 				(/* @__PURE__ */ new Date()).getFullYear(),
-				" SmileCare Dental Clinic. All rights reserved."
+				" Budha Dental Hospital. All rights reserved."
 			] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "flex gap-5",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
@@ -1894,25 +1909,21 @@ function Home() {
 			transition: { duration: .4 },
 			className: "fixed inset-0 z-[100] grid place-items-center bg-background",
 			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
-				animate: {
-					scale: [
-						1,
-						1.15,
-						1
-					],
-					rotate: [
-						0,
-						10,
-						-10,
-						0
-					]
-				},
+				animate: { scale: [
+					1,
+					1.15,
+					1
+				] },
 				transition: {
 					duration: 1.6,
 					repeat: Infinity
 				},
-				className: "grid h-20 w-20 place-items-center rounded-3xl bg-gradient-to-br from-medblue to-teal text-white text-4xl shadow-soft",
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaTooth, {})
+				className: "grid h-24 w-24 place-items-center rounded-3xl bg-white border border-border shadow-soft p-3",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+					src: "/logo (2).png",
+					alt: "Loading Logo",
+					className: "h-16 w-16 object-contain"
+				})
 			})
 		}) }),
 		/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnnouncementBar, {}),

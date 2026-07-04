@@ -5,7 +5,7 @@ export function AnnouncementBar() {
         <div className="flex items-center gap-5 flex-wrap">
           <span className="inline-flex items-center gap-1.5 font-medium">
             <FaPhoneAlt className="text-[10px] opacity-80" />
-            +91 99999 99999
+            +91 90068 88136
           </span>
           <span className="hidden sm:inline-flex items-center gap-1.5 opacity-90">
             <FaClock className="text-[10px]" />

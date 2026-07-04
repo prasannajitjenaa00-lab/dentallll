@@ -60,16 +60,16 @@ export const Route = createRootRouteWithContext()({
       name: "viewport",
       content: "width=device-width, initial-scale=1"
     }, {
-      title: "SmileCare Dental Clinic — Modern & Compassionate Dentistry"
+      title: "Budha Dental Hospital — Modern & Compassionate Dentistry"
     }, {
       name: "description",
-      content: "SmileCare Dental Clinic provides premium dental care with advanced technology, gentle treatment, and expert doctors. Book your appointment today."
+      content: "Budha Dental Hospital provides premium dental care with advanced technology, gentle treatment, and expert doctors. Book your appointment today."
     }, {
       name: "author",
-      content: "SmileCare Dental Clinic"
+      content: "Budha Dental Hospital"
     }, {
       property: "og:title",
-      content: "SmileCare Dental Clinic — Healthy Smiles Begin Here"
+      content: "Budha Dental Hospital — Healthy Smiles Begin Here"
     }, {
       property: "og:description",
       content: "Advanced dental care with modern technology and compassionate treatment. Serving 500+ happy patients."
@@ -83,6 +83,10 @@ export const Route = createRootRouteWithContext()({
     links: [{
       rel: "stylesheet",
       href: appCss
+    }, {
+      rel: "icon",
+      type: "image/png",
+      href: "/logo (2).png"
     }, {
       rel: "preconnect",
       href: "https://fonts.googleapis.com"

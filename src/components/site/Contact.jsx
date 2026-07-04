@@ -9,13 +9,13 @@ export function Contact() {
         <SectionHeader eyebrow="Contact" title={<>Visit or <span className="text-gradient">Call Us</span></>} subtitle="We'd love to hear from you. Reach out anytime — we're here to help." />
         <div className="grid lg:grid-cols-2 gap-8">
           <div className="grid sm:grid-cols-2 gap-4 content-start">
-            <InfoCard icon={<FaMapMarkerAlt />} title="Clinic Address" lines={["123 Wellness Ave,", "MG Road, Bengaluru", "Karnataka 560001"]} />
-            <InfoCard icon={<FaPhoneAlt />} title="Phone Number" lines={["+91 99999 99999", "+91 88888 88888"]} />
-            <InfoCard icon={<FaEnvelope />} title="Email" lines={["care@smilecare.in", "appointments@smilecare.in"]} />
+            <InfoCard icon={<FaMapMarkerAlt />} title="Clinic Address" lines={["opp. Rajender.nagar.terminal car parking,", "Munna Chak, Kankarbagh,", "Chitragupta Nagar, Patna,", "Bihar 800020"]} />
+            <InfoCard icon={<FaPhoneAlt />} title="Phone Number" lines={["+91 90068 88136"]} />
+            <InfoCard icon={<FaEnvelope />} title="Email" lines={["kishoreamartya1@gmail.com"]} />
             <InfoCard icon={<FaClock />} title="Working Hours" lines={["Mon – Sat: 9AM – 9PM", "Sun: 10AM – 4PM"]} />
           </div>
           <div className="rounded-3xl overflow-hidden shadow-soft border border-border h-[420px] lg:h-full min-h-[420px]">
-            <iframe title="Clinic location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.081574817089!2d77.60411!3d12.97406!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae167f26e3aaab%3A0x1c3fef0a3f3f3f3f!2sMG%20Road%2C%20Bengaluru!5e0!3m2!1sen!2sin!4v1700000000000" width="100%" height="100%" loading="lazy" className="border-0" allowFullScreen />
+            <iframe title="Clinic location" src="https://maps.google.com/maps?q=opp.+Rajender.nagar.terminal+car+parking,+Munna+Chak,+Kankarbagh,+Chitragupta+Nagar,+Patna,+Bihar+800020&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" loading="lazy" className="border-0" allowFullScreen />
           </div>
         </div>
       </div>
@@ -50,6 +50,23 @@ export function AppointmentSection({
   });
   const onSubmit = e => {
     e.preventDefault();
+    
+    const messageText = `Hello Doctor,
+
+I would like to request an appointment. Here are my details:
+
+*Name*: ${form.name}
+*Phone*: ${form.phone}
+*Email*: ${form.email || "N/A"}
+*Treatment*: ${form.treatment}
+*Preferred Date*: ${form.date}
+*Message*: ${form.message || "N/A"}`;
+
+    const encodedMessage = encodeURIComponent(messageText);
+    const whatsappUrl = `https://wa.me/919006888136?text=${encodedMessage}`;
+    
+    window.open(whatsappUrl, "_blank");
+
     setSuccess(true);
     setForm({
       name: "",
@@ -77,7 +94,7 @@ export function AppointmentSection({
         once: true
       }} onSubmit={onSubmit} className="rounded-3xl bg-background/90 backdrop-blur border border-border p-6 sm:p-10 shadow-soft grid sm:grid-cols-2 gap-4">
           <Field label="Full Name" value={form.name} onChange={set("name")} placeholder="Jane Doe" required />
-          <Field label="Phone" value={form.phone} onChange={set("phone")} placeholder="+91 99999 99999" required />
+          <Field label="Phone" value={form.phone} onChange={set("phone")} placeholder="+91 90068 88136" required />
           <Field label="Email" type="email" value={form.email} onChange={set("email")} placeholder="you@example.com" />
           <div className="flex flex-col gap-1.5">
             <label className="text-sm font-semibold">Treatment</label>
@@ -150,10 +167,8 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 lg:grid-cols-4 gap-10">
         <div>
           <div className="flex items-center gap-2 font-bold text-xl">
-            <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-medblue to-teal text-white">
-              <FaTooth />
-            </span>
-            SmileCare
+            <img src="/logo (2).png" alt="Budha Dental Hospital Logo" className="h-14 w-auto max-w-[160px] object-contain rounded-xl" />
+            Budha Dental Hospital
           </div>
           <p className="mt-4 text-background/70 text-sm">
             Premium dental care with a gentle touch. Trusted by families across the city for over a decade.
@@ -193,7 +208,7 @@ export function Footer() {
       </div>
 
       <div className="mt-12 border-t border-white/10 pt-6 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-background/60">
-        <div>© {new Date().getFullYear()} SmileCare Dental Clinic. All rights reserved.</div>
+        <div>© {new Date().getFullYear()} Budha Dental Hospital. All rights reserved.</div>
         <div className="flex gap-5">
           <a href="#" className="hover:text-white">Privacy Policy</a>
           <a href="#" className="hover:text-white">Terms</a>

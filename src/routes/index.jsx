@@ -15,10 +15,10 @@ import { TrustBadges } from "@/components/site/TrustBadges";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [{
-      title: "SmileCare Dental Clinic — Healthy Smiles Begin Here"
+      title: "Budha Dental Hospital — Healthy Smiles Begin Here"
     }, {
       name: "description",
-      content: "Premium dental care with modern technology and gentle treatment. Book your visit at SmileCare Dental Clinic — implants, aligners, whitening & more."
+      content: "Premium dental care with modern technology and gentle treatment. Book your visit at Budha Dental Hospital — implants, aligners, whitening & more."
     }]
   }),
   component: Home
@@ -47,13 +47,12 @@ function Home() {
         duration: 0.4
       }} className="fixed inset-0 z-[100] grid place-items-center bg-background">
             <motion.div animate={{
-          scale: [1, 1.15, 1],
-          rotate: [0, 10, -10, 0]
+          scale: [1, 1.15, 1]
         }} transition={{
           duration: 1.6,
           repeat: Infinity
-        }} className="grid h-20 w-20 place-items-center rounded-3xl bg-gradient-to-br from-medblue to-teal text-white text-4xl shadow-soft">
-              <FaTooth />
+        }} className="grid h-24 w-24 place-items-center rounded-3xl bg-white border border-border shadow-soft p-3">
+              <img src="/logo (2).png" alt="Loading Logo" className="h-16 w-16 object-contain" />
             </motion.div>
           </motion.div>}
       </AnimatePresence>

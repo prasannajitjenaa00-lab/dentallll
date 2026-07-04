@@ -27,11 +27,9 @@ export function Navbar({
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-18 items-center justify-between py-3">
           <a href="#home" className="flex items-center gap-2 font-bold text-lg shrink-0">
-            <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-medblue to-teal text-white shadow-soft">
-              <FaTooth className="text-lg" />
-            </span>
+            <img src="/logo (2).png" alt="Budha Dental Hospital Logo" className="h-14 w-auto max-w-[160px] object-contain rounded-xl" />
             <span className="hidden sm:block">
-              Smile<span className="text-gradient">Care</span>
+              Budha Dental <span className="text-gradient">Hospital</span>
             </span>
           </a>
 

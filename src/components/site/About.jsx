@@ -52,7 +52,7 @@ export function About() {
           <p className="mt-5 text-muted-foreground text-lg">
             With over a decade of experience across cosmetic, restorative, and pediatric dentistry,
             Dr. Mehta blends clinical excellence with warm bedside manner. His patient-first
-            philosophy has made SmileCare one of the most trusted clinics in the region.
+            philosophy has made Budha Dental Hospital one of the most trusted clinics in the region.
           </p>
 
           <div className="mt-6 grid sm:grid-cols-2 gap-4">

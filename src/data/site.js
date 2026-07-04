@@ -162,7 +162,7 @@ export const beforeAfter = [{
 export const testimonials = [{
   name: "Ananya Sharma",
   image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
-  review: "The team at SmileCare was incredibly gentle. My root canal was completely painless — I'd never trust another clinic!",
+  review: "The team at Budha Dental Hospital was incredibly gentle. My root canal was completely painless — I'd never trust another clinic!",
   rating: 5
 }, {
   name: "Rahul Verma",
@@ -188,7 +188,7 @@ export const testimonials = [{
 export const gallery = ["https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=900&q=80", "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=900&q=80", "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=900&q=80", "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=900&q=80", "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=900&q=80", "https://images.unsplash.com/photo-1629909615184-74f495363b67?w=900&q=80", "https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?w=900&q=80", "https://images.unsplash.com/photo-1616391182219-e080b4d1043a?w=900&q=80"];
 export const faqs = [{
   q: "Is Root Canal Painful?",
-  a: "Not anymore. With modern rotary endodontics and effective local anesthesia, a root canal at SmileCare feels no different from a regular filling. Most patients report zero discomfort during and after treatment."
+  a: "Not anymore. With modern rotary endodontics and effective local anesthesia, a root canal at Budha Dental Hospital feels no different from a regular filling. Most patients report zero discomfort during and after treatment."
 }, {
   q: "How Often Should I Visit?",
   a: "We recommend a professional cleaning and check-up every 6 months. Regular visits help detect issues early and keep your teeth and gums in optimal health."
@@ -275,4 +275,4 @@ export const navLinks = [{
   label: "Contact",
   href: "#contact"
 }];
-export const WHATSAPP_URL = "https://wa.me/919999999999?text=Hello%20Doctor,%20I%20want%20to%20book%20an%20appointment.";
+export const WHATSAPP_URL = "https://wa.me/919006888136?text=Hello%20Doctor,%20I%20want%20to%20book%20an%20appointment.";

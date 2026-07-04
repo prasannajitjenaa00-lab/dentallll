@@ -2,10 +2,10 @@ import { o as __toESM } from "../_runtime.mjs";
 import { n as require_jsx_runtime, r as require_react, t as QueryClientProvider } from "../_libs/react+tanstack__react-query.mjs";
 import { _ as useRouter, c as HeadContent, d as Outlet, f as lazyRouteComponent, h as Link, m as createRootRouteWithContext, p as createFileRoute, s as Scripts, u as createRouter } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-CBvE8Lal.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-IcuzOG_Y.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
-var styles_default = "/assets/styles-BYqfFM41.css";
+var styles_default = "/assets/styles-ZZ0wMLR2.css";
 function reportLovableError(error, context = {}) {
 	if (typeof window === "undefined") return;
 	window.__lovableEvents?.captureException?.(error, {
@@ -94,18 +94,18 @@ var Route$1 = createRootRouteWithContext()({
 				name: "viewport",
 				content: "width=device-width, initial-scale=1"
 			},
-			{ title: "SmileCare Dental Clinic — Modern & Compassionate Dentistry" },
+			{ title: "Budha Dental Hospital — Modern & Compassionate Dentistry" },
 			{
 				name: "description",
-				content: "SmileCare Dental Clinic provides premium dental care with advanced technology, gentle treatment, and expert doctors. Book your appointment today."
+				content: "Budha Dental Hospital provides premium dental care with advanced technology, gentle treatment, and expert doctors. Book your appointment today."
 			},
 			{
 				name: "author",
-				content: "SmileCare Dental Clinic"
+				content: "Budha Dental Hospital"
 			},
 			{
 				property: "og:title",
-				content: "SmileCare Dental Clinic — Healthy Smiles Begin Here"
+				content: "Budha Dental Hospital — Healthy Smiles Begin Here"
 			},
 			{
 				property: "og:description",
@@ -124,6 +124,11 @@ var Route$1 = createRootRouteWithContext()({
 			{
 				rel: "stylesheet",
 				href: styles_default
+			},
+			{
+				rel: "icon",
+				type: "image/png",
+				href: "/logo (2).png"
 			},
 			{
 				rel: "preconnect",
@@ -158,11 +163,11 @@ function RootComponent() {
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Outlet, {})
 	});
 }
-var $$splitComponentImporter = () => import("./routes-Cs8N-u0E.mjs");
+var $$splitComponentImporter = () => import("./routes-Dvg71Hi6.mjs");
 var rootRouteChildren = { IndexRoute: createFileRoute("/")({
-	head: () => ({ meta: [{ title: "SmileCare Dental Clinic — Healthy Smiles Begin Here" }, {
+	head: () => ({ meta: [{ title: "Budha Dental Hospital — Healthy Smiles Begin Here" }, {
 		name: "description",
-		content: "Premium dental care with modern technology and gentle treatment. Book your visit at SmileCare Dental Clinic — implants, aligners, whitening & more."
+		content: "Premium dental care with modern technology and gentle treatment. Book your visit at Budha Dental Hospital — implants, aligners, whitening & more."
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter, "component")
 }).update({
